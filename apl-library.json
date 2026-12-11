@@ -1,0 +1,20 @@
+{
+  "name": "lightly",
+  "package": "lightly",
+  "version": "1.0.0",
+  "title": "مكتبة lightly للغة APL",
+  "description": "مكتبة lightly للغة APL. كلمات عربية للغة APL تلف حزمة lightly.",
+  "entry": "lightly_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "lightly"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "lightly"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-lightly"
+}
